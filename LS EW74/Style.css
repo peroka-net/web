@@ -1,0 +1,57 @@
+body{
+      margin:0;
+      padding:0;
+      font-weight:100;
+      text-shadow:1px 1px 0px rgba(0,0,0,0.2);
+      font-family:Bold;
+      text-transform:capitalize;
+      color:#f3f3f3;
+      letter-spacing:1;
+      font-size:2.8vmin;
+}
+
+@font-face{
+      font-family:Bold;
+      src:url(Stuff/Bold.ttf);
+}
+
+#Widget{
+       position:absolute; top:0px; left:0px; width:375px; height:667px;
+}
+
+#weatherIcon{
+       position:absolute; top:80%; left:1%; width:16%; z-index:40;
+}
+#city{
+       position:absolute; top:87.5%; left:4%; width:100%; text-align:left; z-index:50;
+}
+
+#L1{
+      position:absolute; top:90%; left:4%; width:20%; height:1px; z-index:50;
+      background-color:#f3f3f3;
+}
+
+#Clock{
+       position:absolute; top:90.5%; left:4%; width:100%; text-align:left; z-index:50;
+       text-transform:uppercase;
+}
+
+#L2{
+       position:absolute; top:93%; left:4%; width:20%; height:1px; z-index:50;
+       background-color:#f3f3f3;
+}
+
+#Cal{
+       position:absolute; top:93.5%; left:4%; width:100%; text-align:left; z-index:50;
+}
+
+#L3{
+       position:absolute; top:96%; left:4%; width:20%; height:1px; z-index:50;
+       background-color:#f3f3f3;
+}
+
+#BatteryLevel{
+       position:absolute; top:96.5%; left:4%; width:100%; text-align:left; z-index:50;
+}
+
+
